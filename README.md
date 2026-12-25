@@ -1,6 +1,6 @@
 # HR Employee Attrition Analytics
 
-**Student:** Aditya Prajapati  
+**Student:** Aditya Prasad Soni  
 **Project Type:** Exploratory Data Analysis (EDA) / Data Analytics  
 **Domain:** Human Resources Analytics
 
